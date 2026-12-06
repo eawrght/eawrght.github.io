@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erica Newman | Applied AI Product Manager & Enterprise FinOps Leader</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-alt: #1a2540;
+      --border: #2a3958;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #10b981;
+      --green-soft: rgba(16, 185, 129, 0.14);
+      --yellow: #f59e0b;
+      --yellow-soft: rgba(245, 158, 11, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    .container { max-width: 1020px; margin: 0 auto; }
+
+    /* Hero Header */
+    header {
+      text-align: center;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 0.4rem;
+    }
+
+    .role-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .bio {
+      max-width: 780px;
+      margin: 0 auto 1.5rem;
+      color: #cbd5e1;
+      font-size: 1.02rem;
+    }
+
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0.7rem 1.35rem;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0b1120;
+    }
+    .btn-primary:hover { opacity: 0.9; }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); }
+
+    /* Pillars */
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1.15rem;
+      color: #ffffff;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 3rem;
+    }
+
+    .pillar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.05rem;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+    }
+
+    .pillar-card p {
+      font-size: 0.92rem;
+      color: #cbd5e1;
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .project-card.featured {
+      border-left: 5px solid var(--accent);
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .status-pill {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .status-live {
+      background: var(--green-soft);
+      color: var(--green);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+    }
+
+    .status-soon {
+      background: var(--yellow-soft);
+      color: var(--yellow);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+
+    .project-card h3 {
+      font-size: 1.35rem;
+      color: #ffffff;
+      margin-bottom: 0.25rem;
+    }
+
+    .project-sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .tag {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      padding: 0.22rem 0.6rem;
+      border-radius: 6px;
+    }
+
+    .project-actions {
+      display: flex;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">Applied AI &bull; Enterprise Product Management &bull; FinOps</div>
+      <h1>Erica Newman</h1>
+      <div class="role-title">Applied AI Product Manager &amp; Enterprise FinOps / ERP Transformation Leader</div>
+      <p class="bio">
+        Bridging 13+ years of enterprise finance, capital project cost control, and SAP S/4HANA transformation leadership with modern agentic AI workflows. I build scalable, audit-ready AI products grounded in deterministic guardrails, clear unit economics, and measurable ROI.
+      </p>
+      <div class="cta-row">
+        <a href="#featured-projects" class="btn btn-primary">Explore Interactive AI Prototypes</a>
+        <a href="https://github.com/eawrght" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile (@eawrght)</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn Profile</a>
+      </div>
+    </header>
+
+    <h2 class="section-title">Core Product &amp; Technical Capabilities</h2>
+    <div class="pillars">
+      <div class="pillar-card">
+        <h3>AI Realism &amp; Guardrail Architecture</h3>
+        <p>Designing clear boundaries between deterministic rules (IAM security, financial math, kill-switches) and probabilistic LLM agents with human-in-the-loop approval gates and eval harnesses.</p>
+      </div>
+      <div class="pillar-card">
+        <h3>Cloud FinOps &amp; Customer TCO</h3>
+        <p>Applying capital project cost-control rigor to AWS/Azure/GCP environments—eliminating test/prod waste, remediating departed-user resources, and isolating shared multi-tenant TCO.</p>
+      </div>
+      <div class="pillar-card">
+        <h3>Enterprise ERP &amp; Regulatory Rigor</h3>
+        <p>Proven track record leading large-scale SAP FI/CO, Fixed Assets, and Project Systems transformations under strict compliance frameworks (GDPR, CCPA, FCC/CPNI, FTC).</p>
+      </div>
+    </div>
+
+    <h2 id="featured-projects" class="section-title">Featured Applied AI Case Studies &amp; Sandboxes</h2>
+    <div class="projects-grid">
+      <div class="project-card featured">
+        <div class="project-header">
+          <div>
+            <h3>SpendCustodian: Cloud FinOps, IAM Turnover &amp; Customer TCO Sandbox</h3>
+            <div class="project-sub">Interactive AWS Governance Prototype &amp; Claude Code Guardrail Architecture</div>
+          </div>
+          <span class="status-pill status-live">Live Interactive Sandbox</span>
+        </div>
+        <p style="color: #cbd5e1; font-size: 0.95rem; margin-bottom: 1rem;">
+          An interactive FinOps and cloud governance prototype demonstrating how deterministic Cloud Custodian policies (3-level idle escalation, departed employee UserID scrubbing, IAM Segregation of Duties across <code>us-east-1</code> and <code>eu-west-2</code>) pair with Claude agents to investigate shared multi-tenant customer TCO spikes. Includes a 36-month historical run-rate simulator and <code>CLAUDE.md</code> specification log.
+        </p>
+        <div class="tag-list">
+          <span class="tag">AWS CUR &amp; IAM SoD</span>
+          <span class="tag">Cloud Custodian</span>
+          <span class="tag">Claude Code &amp; CLAUDE.md</span>
+          <span class="tag">Deterministic vs. Probabilistic</span>
+          <span class="tag">Customer TCO &amp; ROI</span>
+        </div>
+        <div class="project-actions">
+          <a href="https://eawrght.github.io/spendcustodian-ai-finops/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Launch Live AWS Sandbox &rarr;</a>
+          <a href="https://github.com/eawrght/spendcustodian-ai-finops" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View GitHub Repo &amp; CLAUDE.md</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <div>
+            <h3>The AI Idea Graveyard: Rapid Kill-Switch Prototyping</h3>
+            <div class="project-sub">Proof of "Editor-in-Chief" Product Sense &amp; Disposable AI Prototypes</div>
+          </div>
+          <span class="status-pill status-soon">In Development</span>
+        </div>
+        <p style="color: #cbd5e1; font-size: 0.94rem; margin-bottom: 1rem;">
+          A visual post-mortem showcasing how rapid AI-built disposable prototypes validated user workflows in 48 hours—and killed low-ROI features before they entered the engineering backlog.
+        </p>
+        <div class="tag-list">
+          <span class="tag">Lean Product Management</span>
+          <span class="tag">Kill-Switch Mentality</span>
+          <span class="tag">Rapid Prototyping</span>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p><strong>Erica Newman</strong> &bull; Dallas, TX &bull; Applied AI Product Management Portfolio</p>
+      <p style="margin-top: 0.35rem;">Hosted on GitHub Pages (<code>eawrght.github.io</code>)</p>
+    </footer>
+  </div>
+</body>
+</html>
